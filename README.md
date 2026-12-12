@@ -1,6 +1,6 @@
-# 🎓 CampusSphere – An University ERP System
+# 🎓 CampusSphere – An University Management System
 
-CampusSphere is a full-stack University ERP system designed to digitize and streamline academic administration. The platform provides dedicated portals for Administrators, Faculty, and Students, enabling efficient management of departments, students, faculty, courses, and academic activities.
+CampusSphere is a full-stack University Management system designed to digitize and streamline academic administration. The platform provides dedicated portals for Administrators, Faculty, and Students, enabling efficient management of departments, students, faculty, courses, and academic activities.
 
 The application follows a role-based architecture and is deployed on AWS with HTTPS and a custom domain.
 
@@ -343,7 +343,7 @@ Follow the steps below to set up CampusSphere locally for development and testin
 ```bash
 git clone https://github.com/bhargavchandra06/CampusSphere-An-University-ERP-System.git
 
-cd CampusSphere-An-University-ERP-System
+cd CampusSphere-An-University-Management-System
 ```
 
 ---
@@ -392,7 +392,7 @@ The following enhancements can further improve the scalability, performance, and
 
 ## 📊 Project Highlights
 
-- Full-Stack University ERP System
+- Full-Stack University Management System
 - Multi-Role Access (Admin, Faculty, Student)
 - JWT-Based Authentication & Authorization
 - RESTful API Architecture
